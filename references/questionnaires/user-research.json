@@ -1,0 +1,40 @@
+{
+  "title": "用户研究调研",
+  "questions": [
+    {
+      "id": "research_goal",
+      "label": "研究目标",
+      "description": "本次用户研究要回答什么核心问题？"
+    },
+    {
+      "id": "target_participants",
+      "label": "研究对象",
+      "description": "计划访谈哪些用户？需要多少样本量？招募标准？"
+    },
+    {
+      "id": "research_method",
+      "label": "研究方法",
+      "description": "用什么研究方法？访谈/可用性测试/问卷调查/观察？"
+    },
+    {
+      "id": "interview_questions",
+      "label": "访谈提纲",
+      "description": "核心访谈问题列表。"
+    },
+    {
+      "id": "recruitment_channel",
+      "label": "招募渠道",
+      "description": "通过什么渠道招募参与者？"
+    },
+    {
+      "id": "timeline",
+      "label": "时间计划",
+      "description": "招募/访谈/分析/报告各阶段时间安排？"
+    },
+    {
+      "id": "deliverables",
+      "label": "交付物",
+      "description": "需要输出什么交付物？报告/PPT/人物模型/洞察清单？"
+    }
+  ]
+}

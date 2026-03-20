@@ -1,0 +1,45 @@
+{
+  "title": "创业项目定位调研",
+  "questions": [
+    {
+      "id": "idea",
+      "label": "项目想法",
+      "description": "一句话描述你的项目想法。"
+    },
+    {
+      "id": "problem",
+      "label": "用户痛点",
+      "description": "你解决什么用户痛点？这个痛有多痛？"
+    },
+    {
+      "id": "existing_solutions",
+      "label": "现有解决方案",
+      "description": "用户现在用什么方法解决这个问题？缺点是什么？"
+    },
+    {
+      "id": "unique_value",
+      "label": "独特价值",
+      "description": "你比现有解决方案好在哪里？为什么用户会选你？"
+    },
+    {
+      "id": "target_market",
+      "label": "目标市场",
+      "description": "目标市场多大？早期核心用户是谁？"
+    },
+    {
+      "id": "business_model",
+      "label": "商业模式",
+      "description": "你怎么赚钱？定价大概是多少？"
+    },
+    {
+      "id": "competition",
+      "label": "竞争格局",
+      "description": "主要竞争对手是谁？你的竞争壁垒是什么？"
+    },
+    {
+      "id": "mvp_scope",
+      "label": "MVP范围",
+      "description": "最小可行产品包含哪些功能？"
+    }
+  ]
+}

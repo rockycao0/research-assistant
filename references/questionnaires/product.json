@@ -1,0 +1,50 @@
+{
+  "title": "产品需求调研",
+  "questions": [
+    {
+      "id": "problem_statement",
+      "label": "问题描述",
+      "description": "我们要解决什么用户问题？为什么这个问题现在需要解决？"
+    },
+    {
+      "id": "user_persona",
+      "label": "用户画像",
+      "description": "描述典型用户的特征、痛点、使用场景。"
+    },
+    {
+      "id": "user_journey",
+      "label": "用户旅程",
+      "description": "用户从接触产品到完成目标的完整流程是怎样的？"
+    },
+    {
+      "id": "must_have_features",
+      "label": "必须有功能",
+      "description": "P0 级功能，不做这个产品就没法上线。"
+    },
+    {
+      "id": "should_have_features",
+      "label": "应该有功能",
+      "description": "P1 级功能，重要但可以延期。"
+    },
+    {
+      "id": "could_have_features",
+      "label": "可以有功能",
+      "description": "P2 级功能，有更好没有也没关系。"
+    },
+    {
+      "id": "competitors",
+      "label": "竞品分析",
+      "description": "市场上现有竞品有哪些？我们的差异化是什么？"
+    },
+    {
+      "id": "technical_constraints",
+      "label": "技术约束",
+      "description": "技术栈、性能、兼容性等方面的约束？"
+    },
+    {
+      "id": "timeline",
+      "label": "时间计划",
+      "description": "期望的里程碑和上线时间？"
+    }
+  ]
+}

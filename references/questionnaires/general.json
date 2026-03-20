@@ -1,0 +1,40 @@
+{
+  "title": "通用项目需求调研",
+  "questions": [
+    {
+      "id": "project_name",
+      "label": "项目名称",
+      "description": "本次项目的名称是什么?"
+    },
+    {
+      "id": "biz_goal",
+      "label": "业务目标",
+      "description": "本次项目的核心业务目标是什么？期望达到什么效果?"
+    },
+    {
+      "id": "target_users",
+      "label": "目标用户",
+      "description": "目标用户是谁？他们有什么典型特征和使用场景?"
+    },
+    {
+      "id": "core_features",
+      "label": "核心功能",
+      "description": "本次项目必须实现的核心功能有哪些？请按优先级列出。"
+    },
+    {
+      "id": "constraints",
+      "label": "约束条件",
+      "description": "是否有时间、预算、技术栈、安全/合规等方面的约束?"
+    },
+    {
+      "id": "success_metrics",
+      "label": "成功指标",
+      "description": "项目上线后，如何衡量它是成功的？有哪些可量化指标?"
+    },
+    {
+      "id": "stakeholders",
+      "label": "干系人",
+      "description": "项目有哪些关键干系人？决策者是谁?"
+    }
+  ]
+}
